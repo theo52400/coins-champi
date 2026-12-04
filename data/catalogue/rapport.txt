@@ -3,12 +3,12 @@ Avec un nom français, par classe ou ordre (gardées / écartées) : Agaricomyce
 Espèces gardées : 1173
 Anciens noms latins rattachés : 4301
 Rattachées à GBIF : 1173
-Avec au moins une observation en France : 1106 ; observations au total : 565496
+Avec au moins une observation en France : 1106 ; observations au total : 568737
 Wikidata : 1161 espèces, dont 441 avec un article sur Wikipédia en français
 Valeurs de comestibilité sur Wikidata : Q19888517 choice mushroom ; Q19888537 caution mushroom ; Q19888591 deadly mushroom ; Q62102033 edible when cooked ; Q359511 poisonous mushroom ; Q654236 edible mushroom ; Q1169875 psychoactive mushroom ; Q1686195 medicinal mushrooms ; Q4317894 inedible mushroom
 Résumés Wikipédia : 439
 Photos Wikimedia Commons : 903 espèces
-Avec au moins une photo : 1056 / 1173
+Avec au moins une photo : 1057 / 1173
 Signalées mortelles : 11 ; signalées toxiques : 77 ; dans un genre à espèces mortelles : 146
 Index : 1173 espèces, 20 paquets de détails
-Les 40 plus observées : Hypholome en touffes (6491), Tramète versicolore (6062), Amanite rougissante (5906), Polypore marginé (5637), Amanite tue-mouches (5584), Stérée hirsute (5316), Amadouvier (5064), Amanite citrine (4471), Clitocybe laqué (4140), Vesse de loup perlée (3993), Polypore du bouleau (3984), Russule charbonnière (3856), Russule crevassée (3856), Laque améthyste (3656), Calocère visqueuse (3576), Mycène pur (3563), Xylaire du bois (3424), Plutée couleur de cerf (3258), Mycène casquée (3234), Clitocybe nébuleux (3221), Collybie visqueuse (3106), Inocybe à lames couleur de terre (3043), Collybie à lames larges (3012), Schizophylle commun (2927), Coprin chevelu (2865), Cèpe de Bordeaux (2857), Mucicule radicante (2799), Amanite élevée (2712), Satyre puant (2681), Paxille enroulé (2662), Bolet à chair jaune (2657), Armillaire couleur de miel (2645), Pied de mouton (2602), Scléroderme vulgaire (2580), Lépiote élevée (2537), Collybie beurrée (2535), Russule brûlée (2529), Russule noircissante (2529), Oreille de Judas (2524), Bolet bai (2484)
+Les 40 plus observées : Hypholome en touffes (6563), Tramète versicolore (6092), Amanite rougissante (6023), Amanite tue-mouches (5821), Polypore marginé (5650), Stérée hirsute (5235), Amadouvier (5086), Amanite citrine (4578), Clitocybe laqué (4144), Polypore du bouleau (4035), Vesse de loup perlée (4013), Russule charbonnière (3860), Russule crevassée (3860), Laque améthyste (3674), Calocère visqueuse (3602), Mycène pur (3559), Xylaire du bois (3463), Plutée couleur de cerf (3260), Clitocybe nébuleux (3246), Mycène casquée (3242), Collybie visqueuse (3217), Coprin chevelu (3071), Inocybe à lames couleur de terre (3041), Collybie à lames larges (3032), Schizophylle commun (2950), Cèpe de Bordeaux (2940), Mucicule radicante (2813), Amanite élevée (2718), Armillaire couleur de miel (2700), Satyre puant (2699), Bolet à chair jaune (2681), Paxille enroulé (2677), Pied de mouton (2603), Scléroderme vulgaire (2586), Lépiote élevée (2584), Bolet bai (2535), Collybie beurrée (2531), Russule brûlée (2530), Russule noircissante (2530), Oreille de Judas (2482)
