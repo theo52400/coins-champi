@@ -23,7 +23,11 @@ console.log(pts.length + ' points (masque ' + mask.src + ')');
 
 const todayISO = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
 const DAILY = 'precipitation_sum,temperature_2m_mean,temperature_2m_min,temperature_2m_max,et0_fao_evapotranspiration';
-async function batch(list, tries = 4) {
+// Open-Meteo compte chaque point comme un appel, pondéré par la durée (52 jours ≈ ×3,7) : un lot de 50 points ≈ 185 appels,
+// pour une limite de 600 par minute partagée avec les autres utilisateurs du même runner GitHub. D'où la pause entre lots
+// et, sur un refus 429, une attente d'une minute entière.
+const PAUSE_LOT = 20000;
+async function batch(list, tries = 6) {
   const url = 'https://api.open-meteo.com/v1/forecast?latitude=' + list.map(p => p[0]).join(',') + '&longitude=' + list.map(p => p[1]).join(',') +
     '&daily=' + DAILY + '&past_days=45&forecast_days=7&timezone=Europe%2FParis';
   for (let k = 1; ; k++) {
@@ -34,8 +38,9 @@ async function batch(list, tries = 4) {
       return Array.isArray(j) ? j : [j];
     } catch (e) {
       if (k >= tries) throw e;
-      console.log('nouvel essai (' + e.message + ')');
-      await new Promise(res => setTimeout(res, 5000 * k));
+      const limite = /HTTP 429/.test(e.message);
+      console.log('nouvel essai (' + e.message + ')' + (limite ? ' dans 65 s' : ''));
+      await new Promise(res => setTimeout(res, limite ? 65000 : 10000 * k));
     }
   }
 }
@@ -43,6 +48,7 @@ const r1 = v => (v == null ? null : Math.round(v * 10) / 10);
 const out = [];
 let okN = 0;
 for (let i = 0; i < pts.length; i += 50) {
+  if (i) await new Promise(res => setTimeout(res, PAUSE_LOT));
   const part = pts.slice(i, i + 50), res = await batch(part);
   res.forEach((j, k) => {
     const w = C.summarizeWeather(j, todayISO);
